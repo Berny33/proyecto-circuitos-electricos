@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aprende circuitos eléctricos de corriente directa con explicaciones, diagramas y ejercicios interactivos.">
+  <meta name="theme-color" content="#2563EB">
+  <title>VoltiQuest · Circuitos de corriente directa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;500;600;700&family=Source+Code+Pro:wght@500;600;700&family=Wix+Madefor+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="barra-superior">
+    <button class="logo" data-accion="ir" data-hash="#inicio" aria-label="Ir al inicio">
+      <span class="logo-icono">⚡</span><span class="logo-texto">Volti<b>Quest</b></span>
+    </button>
+    <nav class="menu" aria-label="Navegación principal">
+      <button data-nav="inicio" data-accion="ir" data-hash="#inicio">Inicio</button>
+      <button data-nav="mapa" data-accion="ir" data-hash="#mapa">Mapa de niveles</button>
+      <button data-nav="progreso" data-accion="ir" data-hash="#progreso">Mi progreso</button>
+    </nav>
+    <div class="resumen-usuario">
+      <span id="nombre-estudiante">Estudiante</span>
+      <span class="chip chip-puntos" title="Puntos acumulados">💎 <span id="puntos-total">0</span> pts</span>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <nav class="barra-inferior" aria-label="Navegación móvil">
+    <button data-nav="inicio" data-accion="ir" data-hash="#inicio"><span>🏠</span>Inicio</button>
+    <button data-nav="mapa" data-accion="ir" data-hash="#mapa"><span>🗺️</span>Mapa</button>
+    <button data-nav="progreso" data-accion="ir" data-hash="#progreso"><span>📊</span>Progreso</button>
+  </nav>
+
+  <script src="data/contenido.js"></script>
+  <script src="js/mascota.js"></script>
+  <script src="js/diagramas.js"></script>
+  <script src="js/almacen.js"></script>
+  <script src="js/validacion.js"></script>
+  <script src="js/vistas.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

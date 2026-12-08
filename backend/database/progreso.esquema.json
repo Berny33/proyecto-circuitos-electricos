@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Progreso local de VoltiQuest",
+  "description": "Contrato JSON guardado bajo la clave localStorage voltiquest_progreso_v1.",
+  "type": "object",
+  "required": ["niveles"],
+  "properties": {
+    "niveles": {
+      "type": "object",
+      "patternProperties": {
+        "^[1-6]$": {
+          "type": "object",
+          "required": ["aciertos", "errores", "puntos", "estrellas", "completado"],
+          "properties": {
+            "aciertos": { "type": "integer", "minimum": 0, "maximum": 4 },
+            "errores": { "type": "integer", "minimum": 0, "maximum": 4 },
+            "puntos": { "type": "integer", "minimum": 0, "maximum": 100 },
+            "estrellas": { "type": "integer", "minimum": 0, "maximum": 3 },
+            "completado": { "type": "boolean", "const": true }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
