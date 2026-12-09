@@ -40,7 +40,7 @@ function vistaAcceso() {
         </form>
         <p class="suave nota-acceso">Tu nombre y avance se guardan solo en este navegador. No se crea una cuenta ni se envían datos.</p>
       </div>
-      <div class="acceso-mascota">${chispa("feliz", 190)}</div>
+      <div class="acceso-mascota">${chispa("feliz", 250)}</div>
     </div>
   </section>`;
 }
@@ -95,7 +95,7 @@ function vistaInicio() {
         <div class="globo-hero">${r.haEmpezado
           ? "¡Qué bueno verte de nuevo! Sigamos encendiendo circuitos."
           : "¡Hola! Soy Chispa. Te acompaño en cada nivel."}</div>
-        ${chispa("feliz", 190)}
+        ${chispa("feliz", 250)}
       </div>
     </div>
 
@@ -299,7 +299,7 @@ function hojaRetro(s, ej, esUltimo) {
 
   if (s.retro.tipo === "ok") {
     return `<div class="hoja hoja-ok" role="status">
-      <div class="hoja-mascota">${chispa("correcto", 68)}</div>
+      <div class="hoja-mascota">${chispa("correcto", 86)}</div>
       <div class="hoja-contenido">
         <h2>${s.retro.mensaje}</h2>
         <p>${s.intento === 2 ? "Lo lograste en tu segundo intento. ¡Sigue así!" : "¡Respuesta correcta a la primera!"}</p>
@@ -311,7 +311,7 @@ function hojaRetro(s, ej, esUltimo) {
 
   if (s.retro.tipo === "mal1") {
     return `<div class="hoja hoja-mal" role="status">
-      <div class="hoja-mascota">${chispa("incorrecto", 68)}</div>
+      <div class="hoja-mascota">${chispa("incorrecto", 86)}</div>
       <div class="hoja-contenido">
         <h2>Casi, ¡inténtalo de nuevo!</h2>
         ${s.retro.unidad ? `<p><strong>Revisa las unidades:</strong> el resultado de este ejercicio se expresa en otra magnitud.</p>` : ""}
@@ -322,7 +322,7 @@ function hojaRetro(s, ej, esUltimo) {
   }
 
   return `<div class="hoja hoja-mal" role="status">
-      <div class="hoja-mascota">${chispa("incorrecto", 68)}</div>
+      <div class="hoja-mascota">${chispa("incorrecto", 86)}</div>
       <div class="hoja-contenido">
         <h2>Esta vez no salió</h2>
         <p>La respuesta correcta es <strong>${textoRespuestaCorrecta(ej)}</strong>. Así se resuelve:</p>

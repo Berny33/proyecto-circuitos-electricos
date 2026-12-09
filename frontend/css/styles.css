@@ -416,3 +416,19 @@ circle.cubre.trazo { fill: var(--fondo-diagrama); stroke: var(--azul); stroke-wi
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Fracción para fórmulas (p. ej. resistores en paralelo: R_T = 1 / (1/R₁ + 1/R₂ + …)) */
+.frac { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: 0 0.35em; text-align: center; }
+.frac-num { padding: 0 0.5em 0.15em; border-bottom: 2px solid currentColor; line-height: 1.2; }
+.frac-den { padding: 0.15em 0.5em 0; line-height: 1.2; white-space: nowrap; }
+
+/* Chispa (luciérnaga): brillo suave en la cola y aleteo */
+.chispa-cola.anim { animation: parpadear-cola 1.4s ease-in-out infinite; }
+.chispa-brillo.anim { transform-box: fill-box; transform-origin: center; animation: resplandor 1.4s ease-in-out infinite; }
+.chispa-ala.anim { transform-box: fill-box; }
+.chispa-ala-i.anim { transform-origin: 100% 70%; animation: aletear-i 1.8s ease-in-out infinite; }
+.chispa-ala-d.anim { transform-origin: 0% 70%; animation: aletear-d 1.8s ease-in-out infinite; }
+@keyframes parpadear-cola { 0%, 100% { opacity: 1; } 50% { opacity: 1; } }
+@keyframes resplandor { 0%, 100% { opacity: 1; transform: scale(0.92); } 50% { opacity: 1; transform: scale(1.08); } }
+@keyframes aletear-i { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-5deg); } }
+@keyframes aletear-d { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(5deg); } }
