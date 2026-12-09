@@ -16,10 +16,10 @@ Cada nivel sigue el mismo orden: Explicación → Fórmulas → Ejemplo resuelto
 
 | Ejercicio | Tipo | Respuesta correcta |
 |---|---|---|
-| 1.1 | MC | B) 9 C |
-| 1.2 | Num | 12 V |
-| 1.3 | MC | B) 0.56 Ω |
-| 1.4 | Num | 360 J |
+| 1.1 | MC | B) V empuja las cargas (volts) · I es el flujo de cargas (amperes) · R se opone al flujo (ohms) |
+| 1.2 | Num | 1800 Ω |
+| 1.3 | MC | C) 8 Ω |
+| 1.4 | Num | 1000 Ω |
 | 2.1 | MC | B) 54.5 mA |
 | 2.2 | Num | 250 Ω |
 | 2.3 | MC | B) 0.528 W |
@@ -87,153 +87,77 @@ Cada nivel sigue el mismo orden: Explicación → Fórmulas → Ejemplo resuelto
     5. **Resultado: I = 3 A, V = 12 V.**
 
 #### Ejercicio 1.1 — Opción Múltiple
-- **Enunciado:** Por el circuito circula una corriente de 450 mA durante 20 s. ¿Cuánta carga atraviesa cualquier punto del circuito en ese tiempo?
-- **Diagrama del circuito:** lazo con batería de 9 V (+ arriba), resistor R = 20 Ω en el alambre superior y flecha de corriente I = 450 mA (sentido horario). Dato adicional: t = 20 s.
+- **Enunciado:** En el circuito de la figura hay una fuente (V), una corriente (I) y un resistor (R). ¿Qué opción describe correctamente las tres magnitudes y sus unidades?
+- **Diagrama del circuito:** Lazo simple con batería marcada V, resistor marcado R y flecha de corriente I saliendo del terminal +; se identifican las tres magnitudes.
   ```svg
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2937">
-    <defs>
-      <marker id="arrI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
-      <marker id="arrK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker>
-      <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
-    </defs>
-    <rect width="420" height="240" fill="#ffffff"/>
-    <polyline points="80,50 340,50 340,190 80,190 80,50" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
-    <rect x="58" y="104" width="44" height="32" fill="#ffffff"/>
-    <polyline points="80,104 80,114" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
-    <polyline points="80,126 80,136" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
-    <line x1="64" y1="114" x2="96" y2="114" stroke="#1f2937" stroke-width="2"/>
-    <line x1="71" y1="126" x2="89" y2="126" stroke="#1f2937" stroke-width="4"/>
-    <text x="100" y="112" text-anchor="start" fill="#dc2626" font-size="16" font-weight="bold">+</text>
-    <text x="100" y="139" text-anchor="start" fill="#2563eb" font-size="16" font-weight="bold">−</text>
-    <text x="54" y="125" text-anchor="end" fill="#1f2937" font-size="14">9 V</text>
-    <rect x="200" y="39" width="60" height="22" fill="#ffffff"/>
-    <polyline points="200,50 210,50 215,41 225,59 235,41 245,59 250,50 260,50" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
-    <text x="230" y="32" text-anchor="middle" fill="#1f2937" font-size="14">R = 20 Ω</text>
-    <line x1="105" y1="50" x2="145" y2="50" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrI)"/>
-    <text x="125" y="34" text-anchor="middle" fill="#dc2626" font-size="14" font-weight="bold">I = 450 mA</text>
-    <text x="210" y="125" text-anchor="middle" fill="#1f2937" font-size="14">t = 20 s</text>
-  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240" font-family="Arial, sans-serif" font-size="14" fill="#1f2937"><rect width="420" height="240" fill="#fff"/><path d="M80 50H340V190H80V50" fill="none" stroke="#1f2937" stroke-width="2"/><path d="M80 105V114M80 126V135M64 114H96M71 126H89" stroke="#1f2937" stroke-width="2"/><text x="100" y="112" fill="#dc2626">+</text><text x="100" y="140" fill="#2563eb">−</text><text x="52" y="125" text-anchor="end">V</text><path d="M190 50h10l5-9 10 18 10-18 10 18 5-9h10" fill="none" stroke="#1f2937" stroke-width="2"/><text x="220" y="34" text-anchor="middle">R</text><path d="M110 50h38" stroke="#dc2626" stroke-width="2"/><path d="m148 46 8 4-8 4" fill="#dc2626"/><text x="130" y="35" text-anchor="middle" fill="#dc2626">I</text><text x="220" y="115" text-anchor="middle">V: voltaje</text><text x="220" y="137" text-anchor="middle">I: corriente</text><text x="220" y="159" text-anchor="middle">R: resistencia</text></svg>
   ```
 - **Opciones / Formato de respuesta:**
-  * A) 0.0225 C
-  * B) 9 C
-  * C) 44.4 C
-  * D) 9000 C
-- **Respuesta correcta:** **B) 9 C**
-- **Pista (opcional):** Convierte primero los mA a A.
+  * A) V se opone al flujo (ohms) · I empuja las cargas (volts) · R es el flujo de cargas (amperes)
+  * B) V empuja las cargas (volts) · I es el flujo de cargas (amperes) · R se opone al flujo (ohms)
+  * C) V es el flujo de cargas (amperes) · I se opone al flujo (ohms) · R empuja las cargas (volts)
+  * D) V empuja las cargas (amperes) · I es el flujo de cargas (volts) · R se opone al flujo (ohms)
+- **Respuesta correcta:** **B) V empuja las cargas (volts) · I es el flujo de cargas (amperes) · R se opone al flujo (ohms)**
+- **Pista (opcional):** Piensa en una manguera: la presión del agua es el empuje, el agua que corre es el flujo y una parte estrecha se opone al paso.
 - **Por qué es la respuesta correcta (explicación paso a paso):**
-  1. Convertir: 450 mA = 0.450 A.
-  2. Q = I · t = 0.450 × 20 = **9 C**.
-  3. Errores típicos: A) dividir I/t; C) dividir t/I; D) olvidar convertir mA a A (450 × 20 = 9000).
+  1. Voltaje (V): es la diferencia de potencial que entrega la fuente y empuja a las cargas; su unidad es el volt (V).
+  2. Corriente (I): es el flujo de cargas por el conductor; su unidad es el ampere (A) y la corriente convencional sale del terminal +.
+  3. Resistencia (R): es la oposición al paso de la corriente; su unidad es el ohm (Ω).
+  4. La opción correcta es B. En A, C y D se intercambian las magnitudes o sus unidades.
 
 #### Ejercicio 1.2 — Respuesta Numérica
-- **Enunciado:** Una fuente realiza 54 J de trabajo para mover 4.5 C de carga a través de la carga. ¿Cuál es el voltaje de la fuente?
-- **Diagrama del circuito:** lazo con fuente de voltaje desconocido V = ? (+ arriba), bloque "Carga" y flecha de corriente I. Datos dentro del lazo: Q = 4.5 C, W = 54 J.
+- **Enunciado:** Tres resistores están conectados en serie entre los terminales A y B: R₁ = 1 kΩ, R₂ = 470 Ω y R₃ = 330 Ω. ¿Cuál es la resistencia equivalente R_T entre A y B?
+- **Diagrama del circuito:** Tres resistores en serie entre los terminales A y B, conectados en un lazo cerrado con la fuente.
   ```svg
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2937">
-    <defs>
-      <marker id="arrI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
-      <marker id="arrK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker>
-      <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
-    </defs>
-    <rect width="420" height="240" fill="#ffffff"/>
-    <polyline points="80,50 340,50 340,190 80,190 80,50" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
-    <rect x="58" y="104" width="44" height="32" fill="#ffffff"/>
-    <polyline points="80,104 80,114" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
-    <polyline points="80,126 80,136" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
-    <line x1="64" y1="114" x2="96" y2="114" stroke="#1f2937" stroke-width="2"/>
-    <line x1="71" y1="126" x2="89" y2="126" stroke="#1f2937" stroke-width="4"/>
-    <text x="100" y="112" text-anchor="start" fill="#dc2626" font-size="16" font-weight="bold">+</text>
-    <text x="100" y="139" text-anchor="start" fill="#2563eb" font-size="16" font-weight="bold">−</text>
-    <text x="54" y="125" text-anchor="end" fill="#1f2937" font-size="14">V = ?</text>
-    <rect x="200" y="39" width="60" height="22" fill="#ffffff"/>
-    <polyline points="200,50 210,50 215,41 225,59 235,41 245,59 250,50 260,50" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
-    <text x="230" y="32" text-anchor="middle" fill="#1f2937" font-size="14">Carga</text>
-    <line x1="105" y1="50" x2="145" y2="50" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrI)"/>
-    <text x="125" y="34" text-anchor="middle" fill="#dc2626" font-size="14" font-weight="bold">I</text>
-    <text x="210" y="118" text-anchor="middle" fill="#1f2937" font-size="14">Q = 4.5 C movidos</text>
-    <text x="210" y="140" text-anchor="middle" fill="#1f2937" font-size="14">W = 54 J realizados</text>
-  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 220" width="500" height="220" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2937"><rect width="500" height="220" fill="#fff"/><path d="M70 55V175H460V55" fill="none" stroke="#1f2937" stroke-width="2"/><rect x="50" y="95" width="40" height="40" fill="#fff"/><path d="M70 95V105M70 129V135M56 105H84M61 129H79" stroke="#1f2937" stroke-width="2"/><text x="92" y="106" fill="#dc2626">+</text><text x="92" y="135" fill="#2563eb">−</text><text x="46" y="120" text-anchor="end">12 V</text><path d="M70 55H100M160 55H210M270 55H320M380 55H460" fill="none" stroke="#1f2937" stroke-width="2"/><path d="M100 55h10l5-9 10 18 10-18 10 18 5-9h10M210 55h10l5-9 10 18 10-18 10 18 5-9h10M320 55h10l5-9 10 18 10-18 10 18 5-9h10" fill="none" stroke="#1f2937" stroke-width="2"/><text x="130" y="30" text-anchor="middle">R₁ = 1 kΩ</text><text x="240" y="30" text-anchor="middle">R₂ = 470 Ω</text><text x="350" y="30" text-anchor="middle">R₃ = 330 Ω</text><circle cx="86" cy="55" r="3" fill="#1f2937"/><circle cx="440" cy="55" r="3" fill="#1f2937"/><text x="86" y="80" text-anchor="middle">A</text><text x="440" y="80" text-anchor="middle">B</text></svg>
   ```
 - **Opciones / Formato de respuesta:**
-  * Respuesta numérica en **V**. Tolerancia aceptada: **±0.01 V**.
-- **Respuesta correcta:** **12 V**
-- **Pista (opcional):** Voltaje = energía entre carga.
+  * Respuesta numérica en **Ω (ohms)**. Tolerancia aceptada: **±1 Ω**.
+  * También se acepta la respuesta equivalente en kΩ.
+- **Respuesta correcta:** **1800 Ω**
+- **Pista (opcional):** En serie las resistencias se suman; convierte 1 kΩ a ohms antes de sumar.
 - **Por qué es la respuesta correcta (explicación paso a paso):**
-  1. V = W / Q.
-  2. V = 54 / 4.5 = **12 V** (división exacta).
+  1. Convertir: R₁ = 1 kΩ = 1000 Ω.
+  2. Serie: R_T = R₁ + R₂ + R₃ = 1000 + 470 + 330.
+  3. R_T = 1800 Ω (= 1.8 kΩ).
+  4. Comprobación: R_T es mayor que cualquiera de los tres resistores ✔.
 
 #### Ejercicio 1.3 — Opción Múltiple
-- **Enunciado:** Un cable de cobre (ρ = 1.68×10⁻⁸ Ω·m) mide 50 m de largo y tiene una sección transversal de 1.5 mm². ¿Cuál es su resistencia?
-- **Diagrama del circuito:** conductor cilíndrico recto de cobre; longitud L = 50 m (cota con flechas en ambos extremos), área de la sección transversal A = 1.5 mm² en el extremo derecho y ρ = 1.68×10⁻⁸ Ω·m.
+- **Enunciado:** Dos resistores de 10 Ω y 40 Ω están conectados en paralelo entre A y B. ¿Cuál es la resistencia equivalente R_T?
+- **Diagrama del circuito:** Dos resistores en paralelo entre los terminales A y B: R₁ = 10 Ω y R₂ = 40 Ω.
   ```svg
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 215" width="440" height="215" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2937">
-    <defs>
-      <marker id="arrI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
-      <marker id="arrK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker>
-      <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
-    </defs>
-    <rect width="440" height="215" fill="#ffffff"/>
-    <rect x="60" y="70" width="300" height="50" fill="#fcd9a0" stroke="#1f2937" stroke-width="2"/>
-    <ellipse cx="360" cy="95" rx="14" ry="25" fill="#e5a74a" stroke="#1f2937" stroke-width="2"/>
-    <polyline points="360,54 360,68" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
-    <text x="360" y="48" text-anchor="middle" fill="#1f2937" font-size="14">A = 1.5 mm²</text>
-    <text x="190" y="52" text-anchor="middle" fill="#1f2937" font-size="14">Cobre: ρ = 1.68×10⁻⁸ Ω·m</text>
-    <line x1="60" y1="148" x2="360" y2="148" stroke="#1f2937" stroke-width="2" marker-start="url(#arrK)" marker-end="url(#arrK)"/>
-    <text x="210" y="170" text-anchor="middle" fill="#1f2937" font-size="14">L = 50 m</text>
-    <text x="210" y="200" text-anchor="middle" fill="#1f2937" font-size="12">Conductor cilíndrico recto (sección uniforme)</text>
-  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 180" width="420" height="180" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2937"><rect width="420" height="180" fill="#fff"/><path d="M100 60V140M320 60V140M40 100H100M320 100H380M100 60H180M240 60H320M100 140H180M240 140H320" fill="none" stroke="#1f2937" stroke-width="2"/><circle cx="100" cy="100" r="4" fill="#1f2937"/><circle cx="320" cy="100" r="4" fill="#1f2937"/><circle cx="40" cy="100" r="4" fill="#fff" stroke="#1f2937" stroke-width="2"/><circle cx="380" cy="100" r="4" fill="#fff" stroke="#1f2937" stroke-width="2"/><text x="40" y="84" text-anchor="middle">A</text><text x="380" y="84" text-anchor="middle">B</text><rect x="180" y="49" width="60" height="22" fill="#fff"/><path d="M180 60h10l5-9 10 18 10-18 10 18 5-9h10" fill="none" stroke="#1f2937" stroke-width="2"/><text x="210" y="42" text-anchor="middle">R₁ = 10 Ω</text><rect x="180" y="129" width="60" height="22" fill="#fff"/><path d="M180 140h10l5-9 10 18 10-18 10 18 5-9h10" fill="none" stroke="#1f2937" stroke-width="2"/><text x="210" y="122" text-anchor="middle">R₂ = 40 Ω</text></svg>
   ```
 - **Opciones / Formato de respuesta:**
-  * A) 0.056 Ω
-  * B) 0.56 Ω
-  * C) 5.6 Ω
-  * D) 560 Ω
-- **Respuesta correcta:** **B) 0.56 Ω**
-- **Pista (opcional):** 1 mm² = 10⁻⁶ m², no 10⁻³ m².
+  * A) 50 Ω
+  * B) 25 Ω
+  * C) 8 Ω
+  * D) 400 Ω
+- **Respuesta correcta:** **C) 8 Ω**
+- **Pista (opcional):** Usa R_T = 1 / (1/R₁ + 1/R₂). En paralelo el resultado debe ser menor que 10 Ω.
 - **Por qué es la respuesta correcta (explicación paso a paso):**
-  1. Convertir el área: 1.5 mm² = 1.5×10⁻⁶ m².
-  2. R = ρL/A = (1.68×10⁻⁸ × 50) / (1.5×10⁻⁶) = (8.4×10⁻⁷) / (1.5×10⁻⁶).
-  3. R = **0.56 Ω** (exacto).
-  4. Las otras opciones son errores de potencias de 10 al convertir unidades.
+  1. Paralelo: R_T = 1 / (1/10 + 1/40).
+  2. Denominador común 40: 1/10 + 1/40 = 4/40 + 1/40 = 5/40 = 1/8.
+  3. R_T = 1 / (1/8) = 8 Ω.
+  4. Comprobación: 8 Ω es menor que la menor de las ramas (10 Ω) ✔.
+  5. Errores típicos: A) sumarlos como si fueran serie (10 + 40); B) promediarlos ((10 + 40)/2); D) multiplicarlos (10 × 40).
 
 #### Ejercicio 1.4 — Respuesta Numérica
-- **Enunciado:** Una batería de 6 V alimenta un resistor de 12 Ω durante 2 minutos. ¿Cuánta energía entrega la batería en ese tiempo?
-- **Diagrama del circuito:** lazo con batería de 6 V (+ arriba), resistor R = 12 Ω y flecha I = 0.5 A. Dato: t = 2 min.
+- **Enunciado:** Tres resistores están conectados en paralelo entre A y B: R₁ = 6 kΩ, R₂ = 3 kΩ y R₃ = 2 kΩ. ¿Cuál es la resistencia equivalente R_T entre A y B?
+- **Diagrama del circuito:** Tres resistores en paralelo entre los terminales A y B: R₁ = 6 kΩ, R₂ = 3 kΩ y R₃ = 2 kΩ.
   ```svg
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2937">
-    <defs>
-      <marker id="arrI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
-      <marker id="arrK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker>
-      <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
-    </defs>
-    <rect width="420" height="240" fill="#ffffff"/>
-    <polyline points="80,50 340,50 340,190 80,190 80,50" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
-    <rect x="58" y="104" width="44" height="32" fill="#ffffff"/>
-    <polyline points="80,104 80,114" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
-    <polyline points="80,126 80,136" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
-    <line x1="64" y1="114" x2="96" y2="114" stroke="#1f2937" stroke-width="2"/>
-    <line x1="71" y1="126" x2="89" y2="126" stroke="#1f2937" stroke-width="4"/>
-    <text x="100" y="112" text-anchor="start" fill="#dc2626" font-size="16" font-weight="bold">+</text>
-    <text x="100" y="139" text-anchor="start" fill="#2563eb" font-size="16" font-weight="bold">−</text>
-    <text x="54" y="125" text-anchor="end" fill="#1f2937" font-size="14">6 V</text>
-    <rect x="200" y="39" width="60" height="22" fill="#ffffff"/>
-    <polyline points="200,50 210,50 215,41 225,59 235,41 245,59 250,50 260,50" fill="none" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
-    <text x="230" y="32" text-anchor="middle" fill="#1f2937" font-size="14">R = 12 Ω</text>
-    <line x1="105" y1="50" x2="145" y2="50" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrI)"/>
-    <text x="125" y="34" text-anchor="middle" fill="#dc2626" font-size="14" font-weight="bold">I = 0.5 A</text>
-    <text x="210" y="125" text-anchor="middle" fill="#1f2937" font-size="14">t = 2 min</text>
-  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 190" width="420" height="190" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1f2937"><rect width="420" height="190" fill="#fff"/><path d="M100 50V150M320 50V150M40 100H100M320 100H380M100 50H180M240 50H320M100 100H180M240 100H320M100 150H180M240 150H320" fill="none" stroke="#1f2937" stroke-width="2"/><circle cx="100" cy="100" r="4" fill="#1f2937"/><circle cx="320" cy="100" r="4" fill="#1f2937"/><circle cx="40" cy="100" r="4" fill="#fff" stroke="#1f2937" stroke-width="2"/><circle cx="380" cy="100" r="4" fill="#fff" stroke="#1f2937" stroke-width="2"/><text x="40" y="84" text-anchor="middle">A</text><text x="380" y="84" text-anchor="middle">B</text><rect x="180" y="39" width="60" height="22" fill="#fff"/><path d="M180 50h10l5-9 10 18 10-18 10 18 5-9h10" fill="none" stroke="#1f2937" stroke-width="2"/><text x="210" y="32" text-anchor="middle">R₁ = 6 kΩ</text><rect x="180" y="89" width="60" height="22" fill="#fff"/><path d="M180 100h10l5-9 10 18 10-18 10 18 5-9h10" fill="none" stroke="#1f2937" stroke-width="2"/><text x="210" y="82" text-anchor="middle">R₂ = 3 kΩ</text><rect x="180" y="139" width="60" height="22" fill="#fff"/><path d="M180 150h10l5-9 10 18 10-18 10 18 5-9h10" fill="none" stroke="#1f2937" stroke-width="2"/><text x="210" y="132" text-anchor="middle">R₃ = 2 kΩ</text></svg>
   ```
 - **Opciones / Formato de respuesta:**
-  * Respuesta numérica en **J (joules)**. Tolerancia aceptada: **±1 J**. (única pregunta del nivel cuya unidad es energía).
-- **Respuesta correcta:** **360 J**
-- **Pista (opcional):** Primero calcula la carga Q = I·t con t en segundos.
+  * Respuesta numérica en **Ω (ohms)**. Tolerancia aceptada: **±1 Ω**.
+  * También se acepta la respuesta equivalente en kΩ.
+- **Respuesta correcta:** **1000 Ω**
+- **Pista (opcional):** Trabaja todo en kΩ, suma los inversos 1/6 + 1/3 + 1/2 y al final invierte el resultado.
 - **Por qué es la respuesta correcta (explicación paso a paso):**
-  1. Convertir: t = 2 min = 120 s.
-  2. Carga: Q = I·t = 0.5 × 120 = 60 C.
-  3. Energía: W = V·Q = 6 × 60 = **360 J**.
-  4. Comprobación: P = V·I = 3 W; W = P·t = 3 × 120 = 360 J ✔.
+  1. Paralelo (trabajando en kΩ): R_T = 1 / (1/6 + 1/3 + 1/2).
+  2. Denominador común 6: 1/6 + 2/6 + 3/6 = 6/6 = 1.
+  3. R_T = 1 / 1 = 1 kΩ = 1000 Ω.
+  4. Comprobación: 1 kΩ es menor que la menor de las ramas (2 kΩ) ✔.
 
 ---
 ### Nivel 2: Ley de Ohm y potencia (Unidad 1)
@@ -431,9 +355,12 @@ Cada nivel sigue el mismo orden: Explicación → Fórmulas → Ejemplo resuelto
 - **Explicación breve:** En **serie** los elementos comparten un único camino: misma corriente en todos, los voltajes se suman y las resistencias se suman. En **paralelo** los elementos comparten los mismos dos nodos: mismo voltaje en todos, las corrientes se suman y la resistencia equivalente es siempre menor que la menor de las ramas. En circuitos mixtos se reduce paso a paso y luego se "regresa" calculando corrientes y voltajes.
 - **Fórmulas:**
   * Serie: **R_eq = R₁ + R₂ + … + Rₙ**
-  * Paralelo: **1/R_eq = 1/R₁ + 1/R₂ + … + 1/Rₙ**
-  * Dos resistores en paralelo: **R_eq = R₁·R₂ / (R₁ + R₂)**
-  * N resistores iguales en paralelo: **R_eq = R / N**
+  * Paralelo:
+    ```text
+                  1
+    R_T = ───────────────────────────
+          1/R₁ + 1/R₂ + … + 1/Rₙ
+    ```
 - **Ejemplo resuelto:**
   * **Enunciado:** Una fuente de 24 V alimenta a R₁ = 4 Ω en serie con el paralelo de R₂ = 6 Ω y R₃ = 12 Ω. Calcula la resistencia equivalente, la corriente total, el voltaje en el paralelo y las corrientes por R₂ y R₃.
   * **Diagrama del circuito** (descripción técnica + código SVG): batería de 24 V a la izquierda (+ arriba); R₁ = 4 Ω en el alambre superior; después del nodo superior, R₂ = 6 Ω y R₃ = 12 Ω en ramas verticales en paralelo hasta el nodo inferior que regresa a la batería. Flecha roja I = corriente total.
@@ -471,7 +398,7 @@ Cada nivel sigue el mismo orden: Explicación → Fórmulas → Ejemplo resuelto
     </svg>
     ```
   * **Procedimiento paso a paso y resultado:**
-    1. Paralelo: R₂₃ = (6·12)/(6+12) = 72/18 = **4 Ω**.
+    1. Paralelo: R₂₃ = 1 / (1/6 + 1/12) = **4 Ω**.
     2. Equivalente: R_eq = R₁ + R₂₃ = 4 + 4 = **8 Ω**.
     3. Corriente total: I = V/R_eq = 24/8 = **3 A**.
     4. Voltaje en el paralelo: V₂₃ = I·R₂₃ = 3 × 4 = **12 V**.
@@ -605,7 +532,7 @@ Cada nivel sigue el mismo orden: Explicación → Fórmulas → Ejemplo resuelto
 - **Respuesta correcta:** **B) 3 A**
 - **Pista (opcional):** Primero la corriente total, luego el voltaje en el paralelo.
 - **Por qué es la respuesta correcta (explicación paso a paso):**
-  1. R₂₃ = (6·3)/(6+3) = 2 Ω; R_eq = 2 + 2 = 4 Ω.
+  1. R₂₃ = 1 / (1/6 + 1/3) = 2 Ω; R_eq = 2 + 2 = 4 Ω.
   2. I_total = 18/4 = 4.5 A.
   3. V₂₃ = 4.5 × 2 = 9 V.
   4. I₃ = 9/3 = **3 A** (e I₂ = 9/6 = 1.5 A; 1.5 + 3 = 4.5 ✔).
@@ -670,7 +597,7 @@ Cada nivel sigue el mismo orden: Explicación → Fórmulas → Ejemplo resuelto
 - **Fórmulas:**
   * Divisor de voltaje: **Vₓ = V_s · Rₓ / (R₁ + R₂ + … + Rₙ)**
   * Divisor de corriente (2 ramas): **I₁ = I_T · R₂ / (R₁ + R₂)**  ·  **I₂ = I_T · R₁ / (R₁ + R₂)**
-  * Divisor de voltaje con carga: usar R₂ ∥ R_L en lugar de R₂ (R_eq = R₂·R_L / (R₂ + R_L))
+  * Divisor de voltaje con carga: usar R₂ ∥ R_L en lugar de R₂ (R_eq = 1 / (1/R₂ + 1/R_L))
 - **Ejemplo resuelto:**
   * **Enunciado:** (a) Con una fuente de 12 V, R₁ = 10 kΩ y R₂ = 20 kΩ en serie, calcula V₂ y V₁. (b) Una fuente de corriente de 9 mA alimenta a R₃ = 1 kΩ en paralelo con R₄ = 2 kΩ; calcula I₃ e I₄.
   * **Diagrama del circuito** (descripción técnica + código SVG): (a) lazo serie: batería de 12 V, R₁ = 10 kΩ arriba y R₂ = 20 kΩ a la derecha; se mide V₂ en R₂ (+ arriba). (b) fuente de corriente de 9 mA (flecha hacia arriba) alimentando dos ramas en paralelo, R₃ = 1 kΩ y R₄ = 2 kΩ, con flechas I₃ e I₄ hacia abajo.
@@ -917,7 +844,7 @@ Cada nivel sigue el mismo orden: Explicación → Fórmulas → Ejemplo resuelto
 - **Respuesta correcta:** **2.5 V**
 - **Pista (opcional):** Primero combina R₂ en paralelo con R_L.
 - **Por qué es la respuesta correcta (explicación paso a paso):**
-  1. R₂ ∥ R_L = (6·3)/(6+3) = 2 kΩ.
+  1. R₂ ∥ R_L = 1 / (1/6 + 1/3) = 2 kΩ.
   2. Vout = 10 · 2/(6+2) = 10 · 0.25 = **2.5 V**.
   3. Sin carga habría sido 5 V: la carga "carga" al divisor y baja el voltaje.
 

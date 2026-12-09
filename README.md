@@ -6,26 +6,23 @@ VoltiQuest es una plataforma educativa en español para aprender circuitos eléc
 
 No requiere instalar paquetes ni compilar el proyecto.
 
-1. Abre PowerShell en la carpeta del proyecto:
+### En tu computadora
+
+1. Abre una terminal en la carpeta raíz del proyecto (donde está este `README.md`).
+2. Inicia un servidor local:
 
    ```powershell
-   cd "C:\Users\Dell\OneDrive\Documents\Quinto semestre\Circuitos\ProyectoFinal_VoltiQuest\ProyectoFinal_VoltiQuest"
-   ```
-
-2. Entra a la carpeta `frontend` e inicia el servidor:
-
-   ```powershell
-   cd frontend
    python -m http.server 8000
    ```
 
-3. Mantén la terminal abierta y abre <http://localhost:8000> en el navegador.
+3. Abre <http://localhost:8000>. El `index.html` de la raíz te llevará a la aplicación.
+4. Para detener el servidor, presiona `Ctrl+C` en la terminal.
 
-No uses la dirección mostrada por Python como `http://[::]:8000/`; abre `http://localhost:8000` desde tu navegador.
+También puedes usar la extensión Live Server de VS Code: haz clic derecho sobre el `index.html` de la raíz y selecciona **Open with Live Server**. Si prefieres, puedes abrir `frontend/index.html` directamente con Live Server.
 
-Para detener el servidor, presiona `Ctrl+C` en la terminal.
+### En GitHub Pages
 
-También puedes abrir el proyecto con la extensión Live Server de VS Code: haz clic derecho sobre `frontend/index.html` y selecciona **Open with Live Server**.
+En el repositorio, ve a **Settings → Pages**, elige **Deploy from a branch**, selecciona la rama publicada (por ejemplo, `main`) y la carpeta `/(root)`. Cuando termine la publicación, abre la URL que aparece en esa página; el `index.html` raíz redirige a `frontend/`.
 
 Al entrar por primera vez, escribe un nombre o apodo. Es un perfil local de demostración, no una cuenta ni un sistema de autenticación. El nombre y el avance se guardan en el almacenamiento del mismo navegador; no se envían a ningún servidor.
 
@@ -40,6 +37,7 @@ node tests\validacion.test.js
 ```text
 VoltiQuest/
 ├── README.md
+├── index.html
 ├── frontend/
 │   ├── index.html
 │   ├── css/
@@ -105,3 +103,11 @@ Cada nivel muestra la explicación, fórmulas y ejemplo resuelto antes de comenz
 3. **Análisis de circuitos:** leyes de Kirchhoff; introducción a nodos y mallas.
 
 Consulta [`docs/VoltiQuest_Contenido_CD.md`](docs/VoltiQuest_Contenido_CD.md) para el banco íntegro y [`backend/README.md`](backend/README.md) para la persistencia local.
+
+## Integrantes del equipo
+
+- José Gibrán Alonso Bocanegra — ID: 552651
+- Luis Bernardo Arenas Ramírez — ID: 557308
+- Valeria Martín de Santos — ID: 343508
+- Jessica Vanessa Martínez de la Rosa — ID: 550222
+- Danna Sofía Morales Esparza — ID: 550210
