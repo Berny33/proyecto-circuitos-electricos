@@ -7,7 +7,7 @@ const raiz = path.resolve(__dirname, "..");
 const contexto = vm.createContext({ console });
 const bancoOriginal = fs.readFileSync(path.join(raiz, "docs/VoltiQuest_Contenido_CD.md"), "utf8");
 
-for (const archivo of ["frontend/data/contenido.js", "frontend/js/validacion.js"]) {
+for (const archivo of ["frontend/data/contenido.js", "frontend/js/validacion.js", "frontend/js/diagramas.js"]) {
   vm.runInContext(fs.readFileSync(path.join(raiz, archivo), "utf8"), contexto, { filename: archivo });
 }
 
@@ -75,6 +75,27 @@ assert.deepEqual(JSON.parse(JSON.stringify(resultado)), {
   opcionMultiple: 12,
   diagramasEjemplo: 7,
 });
+
+const ejerciciosNivelUno = vm.runInContext(`EJERCICIOS["1"].map(
+  ({ id, tipo, respuestaTexto, valor, unidad }) => ({ id, tipo, respuestaTexto, valor, unidad })
+)`, contexto);
+assert.deepEqual(JSON.parse(JSON.stringify(ejerciciosNivelUno)), [
+  { id: "1.1", tipo: "opcion", respuestaTexto: "B) V empuja las cargas (volts) · I es el flujo de cargas (amperes) · R se opone al flujo (ohms)", valor: null, unidad: null },
+  { id: "1.2", tipo: "numerico", respuestaTexto: "1800 Ω", valor: 1800, unidad: "Ω" },
+  { id: "1.3", tipo: "opcion", respuestaTexto: "C) 8 Ω", valor: null, unidad: null },
+  { id: "1.4", tipo: "numerico", respuestaTexto: "1000 Ω", valor: 1000, unidad: "Ω" },
+]);
+
+const diagramasNivelUno = vm.runInContext(`[
+  ...EJERCICIOS["1"].map((ejercicio) => dibujarDiagrama(ejercicio.diagrama)),
+  ...NIVELES[0].ejemplo.diagramas.map(dibujarDiagrama),
+]`, contexto);
+assert.ok(diagramasNivelUno.every((diagrama) => !diagrama.includes("<figcaption>")));
+assert.ok(diagramasNivelUno.every((diagrama) => diagrama.includes('role="img" aria-label=')));
+
+const formulaParalelo = vm.runInContext('NIVELES[2].formulas.find((formula) => formula.startsWith("Paralelo:"))', contexto);
+assert.match(formulaParalelo, /frac-num">1<\/span>/);
+assert.match(formulaParalelo, /1\/R₁ \+ 1\/R₂/);
 
 const claveOriginal = bancoOriginal
   .split("## Clave de respuestas (para revisión rápida)")[1]

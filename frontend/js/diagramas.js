@@ -197,9 +197,12 @@ function dibujarDiagrama(d) {
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
+    const svg = d.ocultarDescripcion
+      ? d.svg.replace("<svg ", `<svg role="img" aria-label="${descripcion}" `)
+      : d.svg;
     return `<figure class="diagrama diagrama-original">
-      ${d.svg}
-      <figcaption>${descripcion}</figcaption>
+      ${svg}
+      ${d.ocultarDescripcion ? "" : `<figcaption>${descripcion}</figcaption>`}
     </figure>`;
   }
   const dibujos = {
