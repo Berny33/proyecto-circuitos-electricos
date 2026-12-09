@@ -36,10 +36,10 @@ const NIVELES = [
     "titulo": "Voltaje, corriente y resistencia",
     "explicacion": "El voltaje (V) es la diferencia de potencial que entrega una fuente (como una batería): es el “empuje” que mueve a las cargas por el circuito y se mide en volts (V). La corriente (I) es el flujo de cargas eléctricas a través de un conductor y se mide en amperes (A); por convención, la corriente convencional sale del terminal + de la fuente y regresa por el terminal −. La resistencia (R) es la oposición que un material o componente presenta al paso de la corriente y se mide en ohms (Ω). Cuando hay varios resistores se pueden sustituir por una sola resistencia equivalente (R_T): en serie las resistencias se suman, y en paralelo R_T es el inverso de la suma de los inversos, siempre menor que el menor de los resistores.",
     "formulas": [
-      "Unidades: voltaje → volt (V) · corriente → ampere (A) · resistencia → ohm (Ω)",
-      "Prefijos: 1 kΩ = 1000 Ω · 1 mA = 0.001 A · 1 mV = 0.001 V",
-      "Serie: R_T = R₁ + R₂ + R₃ + …",
-      "Paralelo: R_T = <span class=\"frac\"><span class=\"frac-num\">1</span><span class=\"frac-den\">1/R₁ + 1/R₂ + 1/R₃ + …</span></span>"
+      "Unidades: voltaje → volt (V) · corriente → ampere (A) · resistencia → ohm (Ω)<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>Voltaje (V)</b>: el “empuje” que la fuente da a las cargas.<br>• <b>Corriente (I)</b>: cuántas cargas fluyen por el conductor.<br>• <b>Resistencia (R)</b>: qué tanto se opone el material al paso de la corriente.<br>• Las letras V, I y R nombran la magnitud; V, A y Ω son las unidades que se escriben junto al número (12 V, 3 A, 100 Ω).</span>",
+      "Prefijos: 1 kΩ = 1000 Ω , 1 mA = 0.001 A , 1 mV = 0.001 V<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>k (kilo)</b> = mil: 1 kΩ = 1000 Ω.<br>• <b>m (mili)</b> = milésima parte: 1 mA = 0.001 A y 1 mV = 0.001 V.<br>• Convierte a ohms, amperes o volts antes de calcular.</span>",
+      "Serie: R_T = R₁ + R₂ + R₃ + …<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>R_T</b>: resistencia total o equivalente, la que sustituye a todos los resistores (Ω).<br>• <b>R₁, R₂, R₃</b>: el valor de cada resistor (Ω).<br>• <b>…</b>: si hay más resistores, se siguen sumando.</span>",
+      "Paralelo: R_T = <span class=\"frac\"><span class=\"frac-num\">1</span><span class=\"frac-den\">1/R₁ + 1/R₂ + 1/R₃ + …</span></span><span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>R_T</b>: resistencia total o equivalente de todas las ramas (Ω).<br>• <b>1/R₁, 1/R₂, 1/R₃</b>: el inverso de cada resistor (1 dividido entre su valor).<br>• Primero se suman los inversos (denominador) y al final se invierte el resultado (el 1 de arriba).<br>• En paralelo, R_T siempre es menor que el menor de los resistores.</span>"
     ],
     "ejemplo": {
       "enunciado": "Calcula la resistencia equivalente R_T en cada caso: (a) tres resistores en serie, R₁ = 1 kΩ, R₂ = 2 kΩ y R₃ = 3 kΩ; (b) dos resistores en paralelo, R₁ = 6 Ω y R₂ = 3 Ω. En ambos circuitos la fuente es de 12 V y la corriente I sale del terminal +.",
@@ -67,10 +67,10 @@ const NIVELES = [
     "titulo": "Ley de Ohm y potencia",
     "explicacion": "La Ley de Ohm dice que en un resistor la corriente es proporcional al voltaje aplicado e inversamente proporcional a su resistencia. La potencia es la rapidez con la que se transforma energía eléctrica (en un resistor, en calor): se mide en watts (1 W = 1 J/s). Combinando ambas leyes se obtienen tres formas equivalentes de calcular potencia.",
     "formulas": [
-      "V = I · R   ·   I = V / R   ·   R = V / I",
-      "Potencia: P = V · I = I² · R = V² / R  (W)",
-      "Energía: W = P · t  (J, con t en s)",
-      "Prefijos: 1 mA = 10⁻³ A · 1 kΩ = 10³ Ω"
+      "V = I · R  ,  I = V / R  ,  R = V / I<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>V</b>: voltaje en el resistor, en volts (V).<br>• <b>I</b>: corriente que pasa por el resistor, en amperes (A).<br>• <b>R</b>: resistencia del resistor, en ohms (Ω).<br>• Son la misma ley (Ley de Ohm) despejada de tres formas: usa la que tenga como incógnita lo que buscas.</span>",
+      "Potencia: P = V  ,  I = I²  ,  R = V² / R  (W)<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>P</b>: potencia que disipa el resistor, en watts (W).<br>• <b>I²</b>: la corriente multiplicada por sí misma (I × I). <b>V²</b>: el voltaje multiplicado por sí mismo (V × V).<br>• Las tres formas dan el mismo resultado: elige la que use los datos que ya conoces.</span>",
+      "Energía: W = P · t  (J, con t en s)<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>W</b>: energía consumida, en joules (J). Aquí W es energía, no watts.<br>• <b>P</b>: potencia, en watts (W).<br>• <b>t</b>: tiempo que funciona, en segundos (s).</span>",
+      "Prefijos: 1 mA = 10⁻³ A , 1 kΩ = 10³ Ω<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>m (mili)</b> = 10⁻³ = 0.001.<br>• <b>k (kilo)</b> = 10³ = 1000.<br>• Pasa todo a unidades base (V, A, Ω) antes de aplicar las fórmulas.</span>"
     ],
     "ejemplo": {
       "enunciado": "Una batería de 24 V se conecta a un resistor de 8 Ω. Calcula la corriente y la potencia que disipa el resistor.",
@@ -95,8 +95,8 @@ const NIVELES = [
     "titulo": "Serie y paralelo",
     "explicacion": "En serie los elementos comparten un único camino: misma corriente en todos, los voltajes se suman y las resistencias se suman. En paralelo los elementos comparten los mismos dos nodos: mismo voltaje en todos, las corrientes se suman y la resistencia equivalente es siempre menor que la menor de las ramas. En circuitos mixtos se reduce paso a paso y luego se \"regresa\" calculando corrientes y voltajes.",
     "formulas": [
-      "Serie: R_eq = R₁ + R₂ + … + Rₙ",
-      'Paralelo: R_T = <span class="frac"><span class="frac-num">1</span><span class="frac-den">1/R₁ + 1/R₂ + … + 1/Rₙ</span></span>'
+      "Serie: R_T = R₁ + R₂ + … + Rₙ<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>R_T</b>: resistencia total o equivalente (también se escribe R_eq), en Ω.<br>• <b>R₁, R₂, … Rₙ</b>: cada resistor del camino; <b>n</b> es cuántos hay.<br>• En serie todos comparten la misma corriente y los voltajes se suman.</span>",
+      "Paralelo: R_T = <span class=\"frac\"><span class=\"frac-num\">1</span><span class=\"frac-den\">1/R₁ + 1/R₂ + … + 1/Rₙ</span></span><span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>R_T</b>: resistencia total o equivalente de las ramas en paralelo (Ω).<br>• <b>1/R₁, 1/R₂, … 1/Rₙ</b>: el inverso de cada rama (1 dividido entre su resistencia).<br>• Se suman los inversos (denominador) y al final se invierte el resultado (el 1 de arriba).<br>• En paralelo todas las ramas tienen el mismo voltaje y R_T es menor que la menor de las ramas.</span>"
     ],
     "ejemplo": {
       "enunciado": "Una fuente de 24 V alimenta a R₁ = 4 Ω en serie con el paralelo de R₂ = 6 Ω y R₃ = 12 Ω. Calcula la resistencia equivalente, la corriente total, el voltaje en el paralelo y las corrientes por R₂ y R₃.",
@@ -112,7 +112,7 @@ const NIVELES = [
         "Corriente total: I = V/R_eq = 24/8 = 3 A.",
         "Voltaje en el paralelo: V₂₃ = I·R₂₃ = 3 × 4 = 12 V.",
         "Corrientes: I₂ = 12/6 = 2 A, I₃ = 12/12 = 1 A.",
-        "Comprobación: I₂ + I₃ = 3 A = I ✔; V_R1 + V₂₃ = 12 + 12 = 24 V ✔."
+        "Comprobación: I₂ + I₃ = 3 A = I ✔;   V_R1 + V₂₃ = 12 + 12 = 24 V ✔."
       ],
       "resultado": ""
     }
@@ -121,11 +121,11 @@ const NIVELES = [
     "id": 4,
     "unidad": 2,
     "titulo": "Divisores de voltaje y corriente",
-    "explicacion": "Un divisor de voltaje reparte el voltaje de una fuente entre resistores en serie en proporción a cada resistencia (más resistencia → más voltaje). Un divisor de corriente reparte la corriente total entre ramas en paralelo: la rama con menos resistencia recibe más corriente. Atención: en el divisor de corriente de dos ramas, la corriente de una rama usa en el numerador la resistencia de la OTRA rama.",
+    "explicacion": "Un divisor de voltaje reparte el voltaje de una fuente entre resistores en serie en proporción a cada resistencia (más resistencia → más voltaje). Un divisor de corriente reparte la corriente total entre ramas en paralelo: la rama con menos resistencia recibe más corriente. Atención: en el divisor de corriente de dos ramas, la corriente de una rama usa en el numerador la resistencia de la OTRA rama.<br><br><strong>¿Cómo se mide el voltaje y la corriente en estos circuitos?</strong> El voltaje siempre se mide entre dos puntos: el voltímetro se conecta en paralelo con el resistor, con la punta positiva (+) del lado de mayor potencial (por donde entra la corriente) y la negativa (−) del otro lado. Cuando el problema pide el voltaje de un nodo “respecto a tierra” (por ejemplo V_A), se mide entre ese nodo y la tierra (0 V); por eso V_A es la suma de los voltajes de los resistores que hay entre A y tierra. En un divisor de voltaje (serie) cada resistor tiene su propio voltaje y la corriente es la misma. En un divisor de corriente (paralelo) pasa lo contrario: todas las ramas tienen el mismo voltaje y lo que cambia es la corriente de cada una, que se mide con un amperímetro conectado en serie con esa rama.",    
     "formulas": [
-      "Divisor de voltaje: Vₓ = V_s · Rₓ / (R₁ + R₂ + … + Rₙ)",
-      "Divisor de corriente (2 ramas): I₁ = I_T · R₂ / (R₁ + R₂) , I₂ = I_T · R₁ / (R₁ + R₂)",
-      "Divisor de voltaje con carga: usar R₂ ∥ R_L en lugar de R₂ (R_eq = 1 / (1/R₂ + 1/R_L))"
+      "Divisor de voltaje: Vₓ = V_s · Rₓ / (R₁ + R₂ + … + Rₙ)<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>Vₓ</b>: el voltaje que buscas, el del resistor Rₓ (V).<br>• <b>V_s</b>: voltaje de la fuente, el total que se va a repartir (V).<br>• <b>Rₓ</b>: el resistor del que quieres el voltaje (Ω).<br>• <b>R₁ + R₂ + … + Rₙ</b>: suma de todas las resistencias en serie, es decir, la resistencia total (Ω).<br>• A mayor resistencia, mayor porción del voltaje.</span>",
+      "Divisor de corriente (2 ramas): I₁ = I_T · R₂ / (R₁ + R₂) , I₂ = I_T · R₁ / (R₁ + R₂)<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>I_T</b>: corriente total que llega al nodo y se reparte (A).<br>• <b>I₁, I₂</b>: corriente que pasa por cada rama (A).<br>• <b>R₁, R₂</b>: resistencia de cada rama (Ω).<br>• Cuidado: para I₁ el numerador lleva R₂ (la OTRA rama). La rama con menos resistencia recibe más corriente.</span>",
+      "Divisor de voltaje con carga: usar R₂ ∥ R_L en lugar de R₂ (R_eq = 1 / (1/R₂ + 1/R_L))<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>R_L</b>: resistencia de la carga, lo que se conecta a la salida del divisor (Ω).<br>• <b>∥</b>: significa “en paralelo con”. <b>R₂ ∥ R_L</b> es R₂ y la carga conectadas en paralelo.<br>• <b>R_eq</b>: resistencia equivalente de ese paralelo; es la que se usa en lugar de R₂ en la fórmula del divisor.<br>• <b>V_out</b> (voltaje de salida) es el voltaje en la carga.</span>"
     ],
     "ejemplo": {
       "enunciado": "(a) Con una fuente de 12 V, R₁ = 10 kΩ y R₂ = 20 kΩ en serie, calcula V₂ y V₁. (b) Una fuente de corriente de 9 mA alimenta a R₃ = 1 kΩ en paralelo con R₄ = 2 kΩ; calcula I₃ e I₄.",
@@ -154,9 +154,9 @@ const NIVELES = [
     "titulo": "Leyes de Kirchhoff",
     "explicacion": "La Ley de Corrientes de Kirchhoff (LCK) dice que en cualquier nodo la suma de corrientes que entran es igual a la suma de las que salen (la carga no se acumula). La Ley de Voltajes de Kirchhoff (LVK) dice que al recorrer cualquier lazo cerrado la suma algebraica de subidas y bajadas de voltaje es cero. Convención: se elige un sentido de recorrido; pasar de − a + por una fuente es una subida (+); pasar por un resistor en el sentido de la corriente es una bajada (−). Si la corriente sale negativa, simplemente va en sentido contrario al supuesto.",
     "formulas": [
-      "LCK: ΣI_entran = ΣI_salen  (o ΣI = 0 en el nodo)",
-      "LVK: ΣV = 0 en un lazo cerrado",
-      "Lazo de una corriente: ΣV_fuentes = I · ΣR (considerando polaridades)"
+      "LCK: ΣI_entran = ΣI_salen  (o ΣI = 0 en el nodo)<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>LCK</b>: Ley de Corrientes de Kirchhoff.<br>• <b>Σ</b> (sigma): significa “suma de”.<br>• <b>I_entran / I_salen</b>: las corrientes que llegan al nodo y las que se van de él (A).<br>• <b>Nodo</b>: punto donde se unen dos o más ramas. La carga no se acumula: lo que entra, sale.</span>",
+      "LVK: ΣV = 0 en un lazo cerrado<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>LVK</b>: Ley de Voltajes de Kirchhoff.<br>• <b>ΣV</b>: suma de todos los voltajes del lazo, cada uno con su signo (V).<br>• <b>Lazo cerrado</b>: recorrido que sale de un punto y regresa a él.<br>• Las subidas (fuentes, de − a +) suman; las bajadas (resistores) restan.</span>",
+      "Lazo de una corriente: ΣV_fuentes = I · ΣR  (considerando polaridades)<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>ΣV_fuentes</b>: suma de los voltajes de las fuentes, con signo según su polaridad en el sentido del recorrido (V).<br>• <b>I</b>: la corriente única del lazo (A).<br>• <b>ΣR</b>: suma de todas las resistencias del lazo (Ω).<br>• Si I sale negativa, va en sentido contrario al que supusiste.</span>"
     ],
     "ejemplo": {
       "enunciado": "En el lazo, V₁ = 20 V, V₂ = 8 V (opuesta a V₁), R₁ = 2 Ω y R₂ = 4 Ω. Usa LVK para hallar la corriente I y los voltajes en cada resistor.",
@@ -181,9 +181,9 @@ const NIVELES = [
     "titulo": "Introducción a nodos y mallas",
     "explicacion": "Son dos métodos sistemáticos que usan Kirchhoff para circuitos con varios lazos. Método nodal: se elige un nodo de referencia (0 V), las incógnitas son los voltajes de los demás nodos y se escribe una LCK por nodo (útil con ramas en paralelo y fuentes de corriente). Método de mallas: se asigna una corriente de malla en sentido horario a cada lazo y se escribe una LVK por malla; un resistor compartido lleva (I_a − I_b) (útil con lazos en serie y fuentes de voltaje).",
     "formulas": [
-      "Nodal: Σ (V_A − V_k)/R_k  =  corriente inyectada al nodo A (corrientes que SALEN del nodo = fuentes que entran)",
-      "Mallas (2 mallas, resistor compartido R₃): (R₁+R₃)·I₁ − R₃·I₂ = ΣV_subidas₁  y  −R₃·I₁ + (R₂+R₃)·I₂ = ΣV_subidas₂",
-      "Corriente en el resistor compartido: I_R3 = I₁ − I₂"
+      "Nodal: Σ (V_A − V_k)/R_k  =  corriente inyectada al nodo A (corrientes que SALEN del nodo = fuentes que entran)<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>V_A</b>: voltaje del nodo A respecto a la referencia de 0 V (V).<br>• <b>V_k</b>: voltaje del nodo vecino (o de la fuente) conectado a A por el resistor R_k (V).<br>• <b>(V_A − V_k)/R_k</b>: corriente que sale de A por esa rama (Ley de Ohm).<br>• <b>Σ</b>: se suman todas las ramas conectadas a A. A la derecha va la corriente que una fuente de corriente mete al nodo (0 si no hay).</span>",
+      "Mallas (2 mallas, resistor compartido R₃): (R₁+R₃)·I₁ − R₃·I₂ = ΣV_subidas₁  y  −R₃·I₁ + (R₂+R₃)·I₂ = ΣV_subidas₂<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>I₁, I₂</b>: corrientes de malla, cada una en sentido horario dentro de su malla (A).<br>• <b>R₁, R₂</b>: resistores propios de cada malla. <b>R₃</b>: el resistor que comparten las dos mallas (Ω).<br>• <b>(R₁+R₃)</b>: suma de las resistencias por donde pasa I₁. <b>(R₂+R₃)</b>: lo mismo para I₂.<br>• <b>ΣV_subidas</b>: suma de las fuentes que empujan en el sentido de esa corriente (V).<br>• El signo − en R₃·I₂ aparece porque I₂ cruza R₃ en sentido contrario a I₁.</span>",
+      "Corriente en el resistor compartido: I_R3 = I₁ − I₂<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>I_R3</b>: corriente real que pasa por R₃ (A).<br>• <b>I₁ − I₂</b>: se restan porque en R₃ las dos corrientes de malla van en sentidos opuestos.<br>• Si el resultado es positivo, la corriente va en el sentido de I₁; si es negativo, en el de I₂.</span>"
     ],
     "ejemplo": {
       "enunciado": "Dos mallas comparten R₃ = 2 Ω. V₁ = 12 V, R₁ = 2 Ω, R₂ = 4 Ω, V₂ = 4 V. Con corrientes de malla I₁ e I₂ horarias, calcula I₁, I₂ y el voltaje en R₃. Verifica con el método nodal.",
