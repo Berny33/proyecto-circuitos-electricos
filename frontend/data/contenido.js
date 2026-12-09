@@ -30,35 +30,34 @@ const UNIDADES = [
 ];
 
 const NIVELES = [
-  {
+    {
     "id": 1,
     "unidad": 1,
     "titulo": "Voltaje, corriente y resistencia",
-    "explicacion": "El voltaje (V) es la diferencia de potencial que entrega una fuente (como una batería): es el “empuje” que mueve a las cargas por el circuito y se mide en volts (V). La corriente (I) es el flujo de cargas eléctricas a través de un conductor y se mide en amperes (A); por convención, la corriente convencional sale del terminal + de la fuente y regresa por el terminal −. La resistencia (R) es la oposición que un material o componente presenta al paso de la corriente y se mide en ohms (Ω). Cuando hay varios resistores se pueden sustituir por una sola resistencia equivalente (R_T): en serie las resistencias se suman, y en paralelo R_T es el inverso de la suma de los inversos, siempre menor que el menor de los resistores.",
+    "explicacion": "El voltaje (V) es la diferencia de potencial que entrega una fuente (como una batería): es el “empuje” que mueve a las cargas por el circuito y se mide en volts (V). La corriente (I) es el flujo de cargas eléctricas a través de un conductor y se mide en amperes (A); por convención, la corriente convencional sale del terminal + de la fuente y regresa por el terminal −. La resistencia (R) es la oposición que un material o componente presenta al paso de la corriente y se mide en ohms (Ω).<br><br><strong>¿Cómo se miden?</strong> El voltaje se mide entre dos puntos: el voltímetro se conecta en paralelo con el componente. La corriente se mide con el amperímetro conectado en serie, de modo que la corriente pase por el instrumento. Los valores casi siempre traen prefijos (k = mil, m = milésima): hay que convertirlos a volts, amperes u ohms antes de trabajar con ellos. Cuando varios resistores están conectados uno tras otro (en serie), se pueden sustituir por una sola resistencia total R_T, que es la suma de todas.",
     "formulas": [
       "Unidades: voltaje → volt (V) · corriente → ampere (A) · resistencia → ohm (Ω)<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>Voltaje (V)</b>: el “empuje” que la fuente da a las cargas.<br>• <b>Corriente (I)</b>: cuántas cargas fluyen por el conductor.<br>• <b>Resistencia (R)</b>: qué tanto se opone el material al paso de la corriente.<br>• Las letras V, I y R nombran la magnitud; V, A y Ω son las unidades que se escriben junto al número (12 V, 3 A, 100 Ω).</span>",
       "Prefijos: 1 kΩ = 1000 Ω , 1 mA = 0.001 A , 1 mV = 0.001 V<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>k (kilo)</b> = mil: 1 kΩ = 1000 Ω.<br>• <b>m (mili)</b> = milésima parte: 1 mA = 0.001 A y 1 mV = 0.001 V.<br>• Convierte a ohms, amperes o volts antes de calcular.</span>",
-      "Serie: R_T = R₁ + R₂ + R₃ + …<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>R_T</b>: resistencia total o equivalente, la que sustituye a todos los resistores (Ω).<br>• <b>R₁, R₂, R₃</b>: el valor de cada resistor (Ω).<br>• <b>…</b>: si hay más resistores, se siguen sumando.</span>",
-      "Paralelo: R_T = <span class=\"frac\"><span class=\"frac-num\">1</span><span class=\"frac-den\">1/R₁ + 1/R₂ + 1/R₃ + …</span></span><span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>R_T</b>: resistencia total o equivalente de todas las ramas (Ω).<br>• <b>1/R₁, 1/R₂, 1/R₃</b>: el inverso de cada resistor (1 dividido entre su valor).<br>• Primero se suman los inversos (denominador) y al final se invierte el resultado (el 1 de arriba).<br>• En paralelo, R_T siempre es menor que el menor de los resistores.</span>"
+      "Medición: voltímetro en PARALELO · amperímetro en SERIE<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>Voltímetro</b>: mide el voltaje entre dos puntos; se conecta en paralelo con el componente.<br>• <b>Amperímetro</b>: mide la corriente que lo atraviesa; se conecta en serie, dentro del camino de la corriente.</span>",
+      "Serie: R_T = R₁ + R₂ + R₃ + …<span style='display:block;margin-top:6px;font-family:system-ui,sans-serif;font-size:.84rem;font-weight:500;line-height:1.55;color:#475569'><b>Donde:</b><br>• <b>R_T</b>: resistencia total o equivalente, la que sustituye a todos los resistores (Ω).<br>• <b>R₁, R₂, R₃</b>: el valor de cada resistor (Ω).<br>• <b>…</b>: si hay más resistores, se siguen sumando.</span>"
     ],
     "ejemplo": {
-      "enunciado": "Calcula la resistencia equivalente R_T en cada caso: (a) tres resistores en serie, R₁ = 1 kΩ, R₂ = 2 kΩ y R₃ = 3 kΩ; (b) dos resistores en paralelo, R₁ = 6 Ω y R₂ = 3 Ω. En ambos circuitos la fuente es de 12 V y la corriente I sale del terminal +.",
+      "enunciado": "Una fuente de 12 V alimenta tres resistores conectados en serie: R₁ = 1 kΩ, R₂ = 2 kΩ y R₃ = 3 kΩ. ¿Cuál es la resistencia total R_T que ve la fuente?",
       "diagramas": [
         {
-          "descripcion": "(a) lazo con batería de 12 V (+ arriba) y tres resistores en serie sobre el alambre superior: R₁ = 1 kΩ, R₂ = 2 kΩ y R₃ = 3 kΩ; flecha roja I saliendo del +. (b) lazo con batería de 12 V y dos resistores en paralelo en ramas verticales: R₁ = 6 Ω y R₂ = 3 Ω.",
-          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 330\" width=\"460\" height=\"330\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" fill=\"#1f2937\">\n    <defs>\n      <marker id=\"arrI\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#dc2626\"/></marker>\n      <marker id=\"arrK\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#1f2937\"/></marker>\n      <marker id=\"arrB\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#2563eb\"/></marker>\n    </defs>\n    <rect width=\"460\" height=\"330\" fill=\"#ffffff\"/>\n    <text x=\"16\" y=\"24\" text-anchor=\"start\" fill=\"#1f2937\" font-size=\"14\" font-weight=\"bold\">(a) Serie</text>\n    <polyline points=\"70,60 430,60 430,130 70,130 70,60\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <rect x=\"48\" y=\"79\" width=\"44\" height=\"32\" fill=\"#ffffff\"/>\n    <polyline points=\"70,79 70,89\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polyline points=\"70,101 70,111\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"54\" y1=\"89\" x2=\"86\" y2=\"89\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n    <line x1=\"61\" y1=\"101\" x2=\"79\" y2=\"101\" stroke=\"#1f2937\" stroke-width=\"4\"/>\n    <text x=\"90\" y=\"87\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"16\" font-weight=\"bold\">+</text>\n    <text x=\"90\" y=\"114\" text-anchor=\"start\" fill=\"#2563eb\" font-size=\"16\" font-weight=\"bold\">−</text>\n    <text x=\"44\" y=\"100\" text-anchor=\"end\" fill=\"#1f2937\" font-size=\"14\">12 V</text>\n    <rect x=\"160\" y=\"49\" width=\"60\" height=\"22\" fill=\"#ffffff\"/>\n    <polyline points=\"160,60 170,60 175,51 185,69 195,51 205,69 210,60 220,60\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <text x=\"190\" y=\"42\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"14\">R₁ = 1 kΩ</text>\n    <rect x=\"250\" y=\"49\" width=\"60\" height=\"22\" fill=\"#ffffff\"/>\n    <polyline points=\"250,60 260,60 265,51 275,69 285,51 295,69 300,60 310,60\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <text x=\"280\" y=\"42\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"14\">R₂ = 2 kΩ</text>\n    <rect x=\"340\" y=\"49\" width=\"60\" height=\"22\" fill=\"#ffffff\"/>\n    <polyline points=\"340,60 350,60 355,51 365,69 375,51 385,69 390,60 400,60\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <text x=\"370\" y=\"42\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"14\">R₃ = 3 kΩ</text>\n    <line x1=\"100\" y1=\"60\" x2=\"140\" y2=\"60\" stroke=\"#dc2626\" stroke-width=\"2.5\" marker-end=\"url(#arrI)\"/>\n    <text x=\"120\" y=\"44\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"bold\">I</text>\n    <text x=\"16\" y=\"178\" text-anchor=\"start\" fill=\"#1f2937\" font-size=\"14\" font-weight=\"bold\">(b) Paralelo</text>\n    <polyline points=\"70,210 370,210 370,300 70,300 70,210\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polyline points=\"230,210 230,300\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <circle cx=\"230\" cy=\"210\" r=\"4\" fill=\"#1f2937\"/>\n    <circle cx=\"230\" cy=\"300\" r=\"4\" fill=\"#1f2937\"/>\n    <rect x=\"48\" y=\"239\" width=\"44\" height=\"32\" fill=\"#ffffff\"/>\n    <polyline points=\"70,239 70,249\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polyline points=\"70,261 70,271\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"54\" y1=\"249\" x2=\"86\" y2=\"249\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n    <line x1=\"61\" y1=\"261\" x2=\"79\" y2=\"261\" stroke=\"#1f2937\" stroke-width=\"4\"/>\n    <text x=\"90\" y=\"247\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"16\" font-weight=\"bold\">+</text>\n    <text x=\"90\" y=\"274\" text-anchor=\"start\" fill=\"#2563eb\" font-size=\"16\" font-weight=\"bold\">−</text>\n    <text x=\"44\" y=\"260\" text-anchor=\"end\" fill=\"#1f2937\" font-size=\"14\">12 V</text>\n    <rect x=\"219\" y=\"225\" width=\"22\" height=\"60\" fill=\"#ffffff\"/>\n    <polyline points=\"230,225 230,235 221,240 239,250 221,260 239,270 230,275 230,285\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <text x=\"212\" y=\"260\" text-anchor=\"end\" fill=\"#1f2937\" font-size=\"14\">R₁ = 6 Ω</text>\n    <rect x=\"359\" y=\"225\" width=\"22\" height=\"60\" fill=\"#ffffff\"/>\n    <polyline points=\"370,225 370,235 361,240 379,250 361,260 379,270 370,275 370,285\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <text x=\"388\" y=\"260\" text-anchor=\"start\" fill=\"#1f2937\" font-size=\"14\">R₂ = 3 Ω</text>\n    <line x1=\"100\" y1=\"210\" x2=\"140\" y2=\"210\" stroke=\"#dc2626\" stroke-width=\"2.5\" marker-end=\"url(#arrI)\"/>\n    <text x=\"120\" y=\"194\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"bold\">I</text>\n  </svg>"
+          "descripcion": "Lazo con una batería de 12 V (+ arriba) y tres resistores en serie sobre el alambre superior: R₁ = 1 kΩ, R₂ = 2 kΩ y R₃ = 3 kΩ; flecha roja I saliendo del terminal +.",
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 160\" width=\"460\" height=\"160\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" fill=\"#1f2937\">\n    <defs>\n      <marker id=\"arrI\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#dc2626\"/></marker>\n      <marker id=\"arrK\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#1f2937\"/></marker>\n      <marker id=\"arrB\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#2563eb\"/></marker>\n    </defs>\n    <rect width=\"460\" height=\"160\" fill=\"#ffffff\"/>\n    <polyline points=\"70,60 430,60 430,130 70,130 70,60\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <rect x=\"48\" y=\"79\" width=\"44\" height=\"32\" fill=\"#ffffff\"/>\n    <polyline points=\"70,79 70,89\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polyline points=\"70,101 70,111\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"54\" y1=\"89\" x2=\"86\" y2=\"89\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n    <line x1=\"61\" y1=\"101\" x2=\"79\" y2=\"101\" stroke=\"#1f2937\" stroke-width=\"4\"/>\n    <text x=\"90\" y=\"87\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"16\" font-weight=\"bold\">+</text>\n    <text x=\"90\" y=\"114\" text-anchor=\"start\" fill=\"#2563eb\" font-size=\"16\" font-weight=\"bold\">−</text>\n    <text x=\"44\" y=\"100\" text-anchor=\"end\" fill=\"#1f2937\" font-size=\"14\">12 V</text>\n    <rect x=\"160\" y=\"49\" width=\"60\" height=\"22\" fill=\"#ffffff\"/>\n    <polyline points=\"160,60 170,60 175,51 185,69 195,51 205,69 210,60 220,60\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <text x=\"190\" y=\"42\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"14\">R₁ = 1 kΩ</text>\n    <rect x=\"250\" y=\"49\" width=\"60\" height=\"22\" fill=\"#ffffff\"/>\n    <polyline points=\"250,60 260,60 265,51 275,69 285,51 295,69 300,60 310,60\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <text x=\"280\" y=\"42\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"14\">R₂ = 2 kΩ</text>\n    <rect x=\"340\" y=\"49\" width=\"60\" height=\"22\" fill=\"#ffffff\"/>\n    <polyline points=\"340,60 350,60 355,51 365,69 375,51 385,69 390,60 400,60\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <text x=\"370\" y=\"42\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"14\">R₃ = 3 kΩ</text>\n    <line x1=\"100\" y1=\"60\" x2=\"140\" y2=\"60\" stroke=\"#dc2626\" stroke-width=\"2.5\" marker-end=\"url(#arrI)\"/>\n    <text x=\"120\" y=\"44\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"bold\">I</text>\n  </svg>"
         }
       ],
       "pasos": [
-        "Identifica la conexión: en (a) los resistores comparten un solo camino (serie); en (b) comparten los mismos dos nodos (paralelo).",
-        "(a) Serie: R_T = R₁ + R₂ + R₃ = 1 kΩ + 2 kΩ + 3 kΩ = 6 kΩ (= 6000 Ω).",
-        "(b) Paralelo: R_T = 1 / (1/6 + 1/3).",
-        "Suma de inversos con denominador común: 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2.",
-        "R_T = 1 / (1/2) = 2 Ω.",
-        "Comprobación: en serie R_T es mayor que cualquier resistor (6 kΩ > 3 kΩ ✔); en paralelo R_T es menor que el menor de los resistores (2 Ω < 3 Ω ✔).",
-        "Resultado: (a) R_T = 6 kΩ; (b) R_T = 2 Ω."
+        "Identifica la conexión: los tres resistores están uno tras otro, en un solo camino, por eso están en serie.",
+        "Serie: R_T = R₁ + R₂ + R₃.",
+        "Sustituye con los mismos prefijos: R_T = 1 kΩ + 2 kΩ + 3 kΩ = 6 kΩ.",
+        "Conversión: 6 kΩ = 6 × 1000 = 6000 Ω.",
+        "Comprobación: R_T es mayor que cualquiera de los resistores (6 kΩ > 3 kΩ) ✔.",
+        "Resultado: R_T = 6 kΩ = 6000 Ω."
       ],
-      "resultado": "(a) R_T = 6 kΩ; (b) R_T = 2 Ω."
+      "resultado": "R_T = 6 kΩ (6000 Ω)"
     }
   },
   {
@@ -235,79 +234,77 @@ const EJERCICIOS = {
         "La opción correcta es B. En A, C y D se intercambian las magnitudes o sus unidades."
       ]
     },
-    {
+        {
       "id": "1.2",
       "tipo": "numerico",
-      "enunciado": "Tres resistores están conectados en serie entre los terminales A y B: R₁ = 1 kΩ, R₂ = 470 Ω y R₃ = 330 Ω. ¿Cuál es la resistencia equivalente R_T entre A y B?",
+      "enunciado": "Un resistor tiene la etiqueta 4.7 kΩ. ¿Cuál es su resistencia en ohms?",
       "diagrama": {
-        "descripcion": "Tres resistores en serie entre los terminales A y B, conectados en un lazo cerrado con la fuente.",
+        "descripcion": "Un resistor entre los terminales A y B con la etiqueta R = 4.7 kΩ.",
         "ocultarDescripcion": true,
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 220\" width=\"500\" height=\"220\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" fill=\"#1f2937\"><rect width=\"500\" height=\"220\" fill=\"#fff\"/><path d=\"M70 55V175H460V55\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\"/><rect x=\"50\" y=\"95\" width=\"40\" height=\"40\" fill=\"#fff\"/><path d=\"M70 95V105M70 129V135M56 105H84M61 129H79\" stroke=\"#1f2937\" stroke-width=\"2\"/><text x=\"92\" y=\"106\" fill=\"#dc2626\">+</text><text x=\"92\" y=\"135\" fill=\"#2563eb\">−</text><text x=\"46\" y=\"120\" text-anchor=\"end\">12 V</text><path d=\"M70 55H100M160 55H210M270 55H320M380 55H460\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\"/><path d=\"M100 55h10l5-9 10 18 10-18 10 18 5-9h10M210 55h10l5-9 10 18 10-18 10 18 5-9h10M320 55h10l5-9 10 18 10-18 10 18 5-9h10\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\"/><text x=\"130\" y=\"30\" text-anchor=\"middle\">R₁ = 1 kΩ</text><text x=\"240\" y=\"30\" text-anchor=\"middle\">R₂ = 470 Ω</text><text x=\"350\" y=\"30\" text-anchor=\"middle\">R₃ = 330 Ω</text><circle cx=\"86\" cy=\"55\" r=\"3\" fill=\"#1f2937\"/><circle cx=\"440\" cy=\"55\" r=\"3\" fill=\"#1f2937\"/><text x=\"86\" y=\"80\" text-anchor=\"middle\">A</text><text x=\"440\" y=\"80\" text-anchor=\"middle\">B</text></svg>"
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 150\" width=\"420\" height=\"150\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" fill=\"#1f2937\">\n    <defs>\n      <marker id=\"arrI\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#dc2626\"/></marker>\n      <marker id=\"arrK\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#1f2937\"/></marker>\n      <marker id=\"arrB\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#2563eb\"/></marker>\n    </defs>\n    <rect width=\"420\" height=\"150\" fill=\"#ffffff\"/>\n    <polyline points=\"60,85 180,85\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polyline points=\"240,85 360,85\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <circle cx=\"60\" cy=\"85\" r=\"4\" fill=\"#ffffff\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n    <circle cx=\"360\" cy=\"85\" r=\"4\" fill=\"#ffffff\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n    <rect x=\"180\" y=\"74\" width=\"60\" height=\"22\" fill=\"#ffffff\"/>\n    <polyline points=\"180,85 190,85 195,76 205,94 215,76 225,94 230,85 240,85\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <text x=\"210\" y=\"67\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"14\">R = 4.7 kΩ</text>\n    <text x=\"60\" y=\"68\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"14\">A</text>\n    <text x=\"360\" y=\"68\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"14\">B</text>\n    <text x=\"210\" y=\"135\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"13\">Resistor con la etiqueta 4.7 kΩ</text>\n  </svg>"
       },
       "opciones": [],
-      "respuestaTexto": "1800 Ω",
+      "respuestaTexto": "4700 Ω",
       "correcta": null,
-      "valor": 1800,
+      "valor": 4700,
       "unidad": "Ω",
       "tolerancia": 1,
-      "pista": "En serie las resistencias se suman; convierte 1 kΩ a ohms antes de sumar.",
+      "pista": "El prefijo k (kilo) significa mil: multiplica por 1000.",
       "pasos": [
-        "Convertir: R₁ = 1 kΩ = 1000 Ω.",
-        "Serie: R_T = R₁ + R₂ + R₃ = 1000 + 470 + 330.",
-        "R_T = 1800 Ω (= 1.8 kΩ).",
-        "Comprobación: R_T es mayor que cualquiera de los tres resistores ✔."
+        "k (kilo) = 1000, entonces 1 kΩ = 1000 Ω.",
+        "4.7 kΩ = 4.7 × 1000 = 4700 Ω.",
+        "Comprobación: 4700 Ω y 4.7 kΩ son el mismo valor; el prefijo k mueve el punto decimal tres lugares ✔."
       ]
     },
     {
       "id": "1.3",
       "tipo": "opcion",
-      "enunciado": "Dos resistores de 10 Ω y 40 Ω están conectados en paralelo entre A y B. ¿Cuál es la resistencia equivalente R_T?",
+      "enunciado": "Se quiere medir el voltaje en el resistor R y la corriente que circula por el circuito. ¿Cómo deben conectarse los instrumentos?",
       "diagrama": {
-        "descripcion": "Dos resistores en paralelo entre los terminales A y B: R₁ = 10 Ω y R₂ = 40 Ω.",
+        "descripcion": "Lazo con batería de 12 V y un resistor R = 330 Ω; flecha de corriente I. Se quiere medir el voltaje en R y la corriente del circuito.",
         "ocultarDescripcion": true,
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 180\" width=\"420\" height=\"180\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" fill=\"#1f2937\"><rect width=\"420\" height=\"180\" fill=\"#fff\"/><path d=\"M100 60V140M320 60V140M40 100H100M320 100H380M100 60H180M240 60H320M100 140H180M240 140H320\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"4\" fill=\"#1f2937\"/><circle cx=\"320\" cy=\"100\" r=\"4\" fill=\"#1f2937\"/><circle cx=\"40\" cy=\"100\" r=\"4\" fill=\"#fff\" stroke=\"#1f2937\" stroke-width=\"2\"/><circle cx=\"380\" cy=\"100\" r=\"4\" fill=\"#fff\" stroke=\"#1f2937\" stroke-width=\"2\"/><text x=\"40\" y=\"84\" text-anchor=\"middle\">A</text><text x=\"380\" y=\"84\" text-anchor=\"middle\">B</text><rect x=\"180\" y=\"49\" width=\"60\" height=\"22\" fill=\"#fff\"/><path d=\"M180 60h10l5-9 10 18 10-18 10 18 5-9h10\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\"/><text x=\"210\" y=\"42\" text-anchor=\"middle\">R₁ = 10 Ω</text><rect x=\"180\" y=\"129\" width=\"60\" height=\"22\" fill=\"#fff\"/><path d=\"M180 140h10l5-9 10 18 10-18 10 18 5-9h10\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\"/><text x=\"210\" y=\"122\" text-anchor=\"middle\">R₂ = 40 Ω</text></svg>"
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" width=\"420\" height=\"240\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" fill=\"#1f2937\">\n    <defs>\n      <marker id=\"arrI\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#dc2626\"/></marker>\n      <marker id=\"arrK\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#1f2937\"/></marker>\n      <marker id=\"arrB\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#2563eb\"/></marker>\n    </defs>\n    <rect width=\"420\" height=\"240\" fill=\"#ffffff\"/>\n    <polyline points=\"80,50 340,50 340,190 80,190 80,50\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <rect x=\"58\" y=\"104\" width=\"44\" height=\"32\" fill=\"#ffffff\"/>\n    <polyline points=\"80,104 80,114\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polyline points=\"80,126 80,136\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <line x1=\"64\" y1=\"114\" x2=\"96\" y2=\"114\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n    <line x1=\"71\" y1=\"126\" x2=\"89\" y2=\"126\" stroke=\"#1f2937\" stroke-width=\"4\"/>\n    <text x=\"100\" y=\"112\" text-anchor=\"start\" fill=\"#dc2626\" font-size=\"16\" font-weight=\"bold\">+</text>\n    <text x=\"100\" y=\"139\" text-anchor=\"start\" fill=\"#2563eb\" font-size=\"16\" font-weight=\"bold\">−</text>\n    <text x=\"54\" y=\"125\" text-anchor=\"end\" fill=\"#1f2937\" font-size=\"14\">12 V</text>\n    <rect x=\"200\" y=\"39\" width=\"60\" height=\"22\" fill=\"#ffffff\"/>\n    <polyline points=\"200,50 210,50 215,41 225,59 235,41 245,59 250,50 260,50\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <text x=\"230\" y=\"32\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"14\">R = 330 Ω</text>\n    <line x1=\"105\" y1=\"50\" x2=\"145\" y2=\"50\" stroke=\"#dc2626\" stroke-width=\"2.5\" marker-end=\"url(#arrI)\"/>\n    <text x=\"125\" y=\"34\" text-anchor=\"middle\" fill=\"#dc2626\" font-size=\"14\" font-weight=\"bold\">I</text>\n    <text x=\"210\" y=\"118\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"14\">Se quiere medir:</text>\n    <text x=\"210\" y=\"140\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"13\">• el voltaje en R</text>\n    <text x=\"210\" y=\"160\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"13\">• la corriente I del circuito</text>\n  </svg>"
       },
       "opciones": [
-        "A) 50 Ω",
-        "B) 25 Ω",
-        "C) 8 Ω",
-        "D) 400 Ω"
+        "Voltímetro en serie con R y amperímetro en paralelo con R",
+        "Voltímetro en paralelo con R y amperímetro en serie con el circuito",
+        "Los dos instrumentos en serie con R",
+        "Los dos instrumentos en paralelo con R"
       ],
-      "respuestaTexto": "C) 8 Ω",
-      "correcta": 2,
+      "respuestaTexto": "B) Voltímetro en paralelo con R y amperímetro en serie con el circuito",
+      "correcta": 1,
       "valor": null,
       "unidad": null,
       "tolerancia": null,
-      "pista": "Usa R_T = 1 / (1/R₁ + 1/R₂). En paralelo el resultado debe ser menor que 10 Ω.",
+      "pista": "El voltaje se mide ENTRE los dos extremos del componente; la corriente se mide cuando pasa POR el instrumento.",
       "pasos": [
-        "Paralelo: R_T = 1 / (1/10 + 1/40).",
-        "Denominador común 40: 1/10 + 1/40 = 4/40 + 1/40 = 5/40 = 1/8.",
-        "R_T = 1 / (1/8) = 8 Ω.",
-        "Comprobación: 8 Ω es menor que la menor de las ramas (10 Ω) ✔.",
-        "Errores típicos: A) sumarlos como si fueran serie (10 + 40); B) promediarlos ((10 + 40)/2); D) multiplicarlos (10 × 40)."
+        "El voltaje es una diferencia entre dos puntos, así que el voltímetro se conecta en paralelo con R (uno en cada extremo, con la punta + del lado de mayor potencial).",
+        "La corriente debe atravesar el instrumento para medirse, así que el amperímetro se conecta en serie, abriendo el camino por donde circula la corriente.",
+        "Por eso la correcta es B.",
+        "Errores típicos: A) invierte las conexiones; C) y D) usan la misma conexión para los dos instrumentos."
       ]
     },
     {
       "id": "1.4",
       "tipo": "numerico",
-      "enunciado": "Tres resistores están conectados en paralelo entre A y B: R₁ = 6 kΩ, R₂ = 3 kΩ y R₃ = 2 kΩ. ¿Cuál es la resistencia equivalente R_T entre A y B?",
+      "enunciado": "Dos resistores están conectados en serie entre los terminales A y B: R₁ = 2.2 kΩ y R₂ = 680 Ω. ¿Cuál es la resistencia total R_T entre A y B?",
       "diagrama": {
-        "descripcion": "Tres resistores en paralelo entre los terminales A y B: R₁ = 6 kΩ, R₂ = 3 kΩ y R₃ = 2 kΩ.",
+        "descripcion": "Dos resistores en serie entre los terminales A y B: R₁ = 2.2 kΩ y R₂ = 680 Ω.",
         "ocultarDescripcion": true,
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 190\" width=\"420\" height=\"190\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" fill=\"#1f2937\"><rect width=\"420\" height=\"190\" fill=\"#fff\"/><path d=\"M100 50V150M320 50V150M40 100H100M320 100H380M100 50H180M240 50H320M100 100H180M240 100H320M100 150H180M240 150H320\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"100\" r=\"4\" fill=\"#1f2937\"/><circle cx=\"320\" cy=\"100\" r=\"4\" fill=\"#1f2937\"/><circle cx=\"40\" cy=\"100\" r=\"4\" fill=\"#fff\" stroke=\"#1f2937\" stroke-width=\"2\"/><circle cx=\"380\" cy=\"100\" r=\"4\" fill=\"#fff\" stroke=\"#1f2937\" stroke-width=\"2\"/><text x=\"40\" y=\"84\" text-anchor=\"middle\">A</text><text x=\"380\" y=\"84\" text-anchor=\"middle\">B</text><rect x=\"180\" y=\"39\" width=\"60\" height=\"22\" fill=\"#fff\"/><path d=\"M180 50h10l5-9 10 18 10-18 10 18 5-9h10\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\"/><text x=\"210\" y=\"32\" text-anchor=\"middle\">R₁ = 6 kΩ</text><rect x=\"180\" y=\"89\" width=\"60\" height=\"22\" fill=\"#fff\"/><path d=\"M180 100h10l5-9 10 18 10-18 10 18 5-9h10\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\"/><text x=\"210\" y=\"82\" text-anchor=\"middle\">R₂ = 3 kΩ</text><rect x=\"180\" y=\"139\" width=\"60\" height=\"22\" fill=\"#fff\"/><path d=\"M180 150h10l5-9 10 18 10-18 10 18 5-9h10\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\"/><text x=\"210\" y=\"132\" text-anchor=\"middle\">R₃ = 2 kΩ</text></svg>"
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 150\" width=\"420\" height=\"150\" font-family=\"Arial, Helvetica, sans-serif\" font-size=\"14\" fill=\"#1f2937\">\n    <defs>\n      <marker id=\"arrI\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#dc2626\"/></marker>\n      <marker id=\"arrK\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#1f2937\"/></marker>\n      <marker id=\"arrB\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#2563eb\"/></marker>\n    </defs>\n    <rect width=\"420\" height=\"150\" fill=\"#ffffff\"/>\n    <polyline points=\"40,85 380,85\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <circle cx=\"40\" cy=\"85\" r=\"4\" fill=\"#ffffff\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n    <circle cx=\"380\" cy=\"85\" r=\"4\" fill=\"#ffffff\" stroke=\"#1f2937\" stroke-width=\"2\"/>\n    <text x=\"40\" y=\"68\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"14\">A</text>\n    <text x=\"380\" y=\"68\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"14\">B</text>\n    <rect x=\"100\" y=\"74\" width=\"60\" height=\"22\" fill=\"#ffffff\"/>\n    <polyline points=\"100,85 110,85 115,76 125,94 135,76 145,94 150,85 160,85\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <text x=\"130\" y=\"67\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"14\">R₁ = 2.2 kΩ</text>\n    <rect x=\"230\" y=\"74\" width=\"60\" height=\"22\" fill=\"#ffffff\"/>\n    <polyline points=\"230,85 240,85 245,76 255,94 265,76 275,94 280,85 290,85\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <text x=\"260\" y=\"67\" text-anchor=\"middle\" fill=\"#1f2937\" font-size=\"14\">R₂ = 680 Ω</text>\n  </svg>"
       },
       "opciones": [],
-      "respuestaTexto": "1000 Ω",
+      "respuestaTexto": "2880 Ω",
       "correcta": null,
-      "valor": 1000,
+      "valor": 2880,
       "unidad": "Ω",
       "tolerancia": 1,
-      "pista": "Trabaja todo en kΩ, suma los inversos 1/6 + 1/3 + 1/2 y al final invierte el resultado.",
+      "pista": "En serie las resistencias se suman; convierte 2.2 kΩ a ohms antes de sumar.",
       "pasos": [
-        "Paralelo (trabajando en kΩ): R_T = 1 / (1/6 + 1/3 + 1/2).",
-        "Denominador común 6: 1/6 + 2/6 + 3/6 = 6/6 = 1.",
-        "R_T = 1 / 1 = 1 kΩ = 1000 Ω.",
-        "Comprobación: 1 kΩ es menor que la menor de las ramas (2 kΩ) ✔."
+        "Convertir: R₁ = 2.2 kΩ = 2.2 × 1000 = 2200 Ω.",
+        "Serie: R_T = R₁ + R₂ = 2200 + 680.",
+        "R_T = 2880 Ω (= 2.88 kΩ).",
+        "Comprobación: R_T es mayor que cada uno de los resistores ✔."
       ]
     }
   ],
