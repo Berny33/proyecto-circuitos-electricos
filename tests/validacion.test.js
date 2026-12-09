@@ -81,9 +81,9 @@ const ejerciciosNivelUno = vm.runInContext(`EJERCICIOS["1"].map(
 )`, contexto);
 assert.deepEqual(JSON.parse(JSON.stringify(ejerciciosNivelUno)), [
   { id: "1.1", tipo: "opcion", respuestaTexto: "B) V empuja las cargas (volts) · I es el flujo de cargas (amperes) · R se opone al flujo (ohms)", valor: null, unidad: null },
-  { id: "1.2", tipo: "numerico", respuestaTexto: "1800 Ω", valor: 1800, unidad: "Ω" },
-  { id: "1.3", tipo: "opcion", respuestaTexto: "C) 8 Ω", valor: null, unidad: null },
-  { id: "1.4", tipo: "numerico", respuestaTexto: "1000 Ω", valor: 1000, unidad: "Ω" },
+  { id: "1.2", tipo: "numerico", respuestaTexto: "4700 Ω", valor: 4700, unidad: "Ω" },
+  { id: "1.3", tipo: "opcion", respuestaTexto: "B) Voltímetro en paralelo con R y amperímetro en serie con el circuito", valor: null, unidad: null },
+  { id: "1.4", tipo: "numerico", respuestaTexto: "2880 Ω", valor: 2880, unidad: "Ω" },
 ]);
 
 const diagramasNivelUno = vm.runInContext(`[
